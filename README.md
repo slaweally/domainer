@@ -4,7 +4,7 @@ Domain simsarları için Windows uygulaması: alan adı arama, boşa düşen dom
 
 **[⬇ İndir (DomainTakip-Setup.exe)](https://github.com/slaweally/domainer/releases/latest/download/DomainTakip-Setup.exe)**
 
-Programı kullanmak için **lisans** gerekir: e-posta adresiniz ve size verilen doğrulama kodu. Lisans için: [comez.dev](https://comez.dev)
+Programı kullanmak için **lisans** gerekir: e-posta adresiniz ve size verilen doğrulama kodu. Lisans için: ali@comez.dev
 
 Windows SmartScreen uyarı verirse: **Ek bilgi → Yine de çalıştır**.
 
